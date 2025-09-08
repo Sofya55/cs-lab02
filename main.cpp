@@ -11,5 +11,6 @@ int main()
     cout << "A - B = " << a - b << '\n';
     cout << "A * B = " << a * b << '\n';
     cout << "A / B = " << a / b << '\n';
+    cout << "Максимум из A и B = " << std::max(a, b) << '\n';
     return 0;
 }
