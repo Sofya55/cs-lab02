@@ -1,11 +1,11 @@
 #include <iostream>
-
+#include <algorithm> // для std::max
 using namespace std;
 // you may type whatever you want
 int main()
 {
     cout << "Enter A and B: ";
-    int a, b;
+    double a, b;
     cin >> a >> b;
     cout << "A + B = " << a + b << '\n';
     cout << "A - B = " << a - b << '\n';
